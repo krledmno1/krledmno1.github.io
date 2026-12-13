@@ -1,0 +1,9 @@
+@inproceedings{BHKN25,
+  author    = {David Basin and Fran{\c{c}}ois Hublet and Sr{\dj}an Krsti{\'c} and Ho{\`{a}}ng Nguy{\~{\^{e}}}n},
+  title     = {Mechanizing Privacy by Design},
+  booktitle = {{ACM} {SIGSAC} Conference on Computer and Communications Security {(CCS)}},
+  publisher = {{ACM}},
+  year      = {2025},
+  url       = {https://doi.org/10.1145/3719027.3748271},
+  doi       = {10.1145/3719027.3748271},
+}

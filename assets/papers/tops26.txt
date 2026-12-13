@@ -1,0 +1,14 @@
+@article{HNSKDB2026,
+  author       = {David Basin and
+                  Juan Guarnizo and
+                  Sr\dj{}an Krsti\'c and
+                  Ho{\`{a}}ng Nguyen},
+  title        = {Modeling Access Control Is Worth It!},
+  journal      = {{ACM} Trans. Priv. Secur.},
+  volume       = {29},
+  number       = {4},
+  pages        = {},
+  year         = {2026},
+  url          = {},
+  doi          = {},
+}

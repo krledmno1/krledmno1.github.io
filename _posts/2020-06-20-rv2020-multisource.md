@@ -9,10 +9,10 @@ authors: David Basin, Matthieu Gras, Srđan Krstić, Joshua Schneider
 details: In the 20th International Conference on Runtime Verification (RV 2020).
 pdf: /assets/papers/rv20-multisource.pdf
 slides: 
-doi: 
+doi: https://doi.org/10.1007/978-3-030-60508-7_11
 bibtex: /assets/papers/rv20-multisource.txt
 draft:
-repo: https://bitbucket.org/krle/scalable-online-monitor/src/multisource_checkpointing/
+repo: https://bitbucket.org/krle/scalable-online-monitor/src/checkpointing/
 artifact: https://github.com/krledmno1/krledmno1.github.io/releases/download/v1.0/multi-source.tar.gz
 ---
 

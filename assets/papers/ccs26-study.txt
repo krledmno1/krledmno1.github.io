@@ -1,0 +1,9 @@
+@inproceedings{NKB26,
+  author    = {Ho{\`{a}}ng Nguy{\~{\^{e}}}n and Sr{\dj}an Krsti{\'c} and David Basin},
+  title     = {Models Trump Code: An Empirical Analysis of {GDPR} Compliance},
+  booktitle = {{ACM} {SIGSAC} Conference on Computer and Communications Security {(CCS)}},
+  publisher = {{ACM}},
+  year      = {2026},
+  url       = {https://doi.org/10.1145/3830454.3832656},
+  doi       = {10.1145/3830454.3832656},
+}

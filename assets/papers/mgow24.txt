@@ -2,6 +2,7 @@
       title={Towards an Enforceable GDPR Specification}, 
       author={François Hublet and Alexander Kvamme and Srđan Krstić},
       year={2024},
+      howpublished={Workshop on Mapping and Governing the Online World ({MGOW})},
       eprint={2402.17350},
       archivePrefix={arXiv},
       primaryClass={cs.CR}

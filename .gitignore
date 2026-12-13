@@ -5,3 +5,4 @@ _site
 *.gem
 .DS_Store
 Mailhide.pdf
+vendor

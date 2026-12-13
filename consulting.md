@@ -48,5 +48,5 @@ Areas of expertise and personal interests include:
 
 I work both with **decision-makers**, supporting them in understanding the compliance requirements,
 as well as with **technical teams** helping them 
-(1) evaluate the curretent state of their systems' compliance, 
+(1) evaluate the current state of their systems' compliance, 
 (2) refine high-level requirements and principles to system-specific low-level requirements, and (3) guide them with system design and implementation. 

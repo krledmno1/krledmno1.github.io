@@ -1,0 +1,7 @@
+@inproceedings{CiavottaKT17,
+  author    = {Michele Ciavotta and Sr{\dj}an Krsti{\'c} and Damian A. Tamburri},
+  title     = {HyperSpark: {A} Software Engineering Approach to Parallel Metaheuristics},
+  booktitle = {12th Metaheuristics International Conference ({MIC})},
+  year      = {2017},
+  url       = {http://hdl.handle.net/10281/186958},
+}

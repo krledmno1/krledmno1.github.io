@@ -1,5 +1,7 @@
-@misc{rvbc18,
-  title = {{Runtime Verification Benchmark Challenge} - FOStreams Benchmark},
-  year = {2018},
-  howpublished = {\url{https://github.com/runtime-verification/benchmark-challenge-2018}}
+@misc{SchneiderK18,
+  author       = {Joshua Schneider and Sr{\dj}an Krsti{\'c}},
+  title        = {Stream Characteristics for First-Order Monitoring},
+  howpublished = {Benchmark Challenge of the 18th International Conference on Runtime Verification ({RV})},
+  year         = {2018},
+  url          = {https://github.com/runtime-verification/benchmark-challenge-2018},
 }

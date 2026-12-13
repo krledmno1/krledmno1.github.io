@@ -1,0 +1,7 @@
+@phdthesis{Krstic16,
+  author = {Sr{\dj}an Krsti{\'c}},
+  title  = {Trace Checking of Quantitative Properties},
+  school = {Politecnico di Milano},
+  year   = {2016},
+  url    = {https://www.politesi.polimi.it/handle/10589/117563},
+}

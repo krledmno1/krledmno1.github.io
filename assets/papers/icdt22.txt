@@ -1,6 +1,11 @@
-@article{rkdb-practical,
+@inproceedings{RBKT22,
   author    = {Martin Raszyk and David Basin and Sr{\dj}an Krsti{\'c} and Dmitriy Traytel},
   title     = {Practical Relational Calculus Query Evaluation},
-  booktitle = {25th International Conference on Database Theory (ICDT)},
+  booktitle = {25th International Conference on Database Theory ({ICDT})},
+  series    = {LIPIcs},
+  volume    = {220},
+  publisher = {Schloss Dagstuhl - Leibniz-Zentrum f{\"u}r Informatik},
   year      = {2022},
+  url       = {https://doi.org/10.4230/LIPIcs.ICDT.2022.11},
+  doi       = {10.4230/LIPIcs.ICDT.2022.11},
 }

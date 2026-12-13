@@ -1,0 +1,9 @@
+@inproceedings{HMDHKB26,
+  author    = {Fran{\c{c}}ois Hublet and Jakob Merane and Jonas Degelo and Wei-En Hsieh and Sr{\dj}an Krsti{\'c} and David Basin},
+  title     = {Lex: Turning Laws into Enforceable Security Policies},
+  booktitle = {{ACM} {SIGSAC} Conference on Computer and Communications Security {(CCS)}},
+  publisher = {{ACM}},
+  year      = {2026},
+  url       = {https://doi.org/10.1145/3830454.3846777},
+  doi       = {10.1145/3830454.3846777},
+}

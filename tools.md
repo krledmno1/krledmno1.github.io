@@ -11,6 +11,12 @@ permalink: /tools/
 
 ---
 
+- [Lex](https://github.com/francois-hublet/lex/)
+- [MiniF](https://github.com/dgalan7/minif)
+- [EnfGuard](https://github.com/runtime-enforcement/enfguard)
+- [InstrLib](https://github.com/runtime-enforcement/instrlib)
+- [WhyEnf](https://github.com/runtime-enforcement/whyenf)
+- [RC2SQL](https://github.com/rc2sql/rc2sql)
 - [Databank](https://gitlab.ethz.ch/fhublet/enforcing-the-gdpr)
 - [RV Benchmark Generator](https://hub.docker.com/r/infsec/benchmark)
 - [Verimon](https://bitbucket.org/jshs/monpoly/)
